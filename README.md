@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm hydra
 
-<!--
-**hydra-b0t/hydra-b0t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer interested in game modding, C#, and creating tools and projects.
 
-Here are some ideas to get you started:
+### What I'm working on
+- **EternalWinter** — A Sons of the Forest mod that keeps the world in Winter.
+- Exploring game modding and development with C# and .NET.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+- C#
+- .NET
+- Git & GitHub
+- Unity / IL2CPP modding
+
+### Find me
+- GitHub: [@hydra-b0t](https://github.com/hydra-b0t)
+- SOTF Mods: [hydra](https://sotf-mods.com/profile/hydra)
+
+---
+
+*Building things, learning along the way.*
